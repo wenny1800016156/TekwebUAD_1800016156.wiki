@@ -3,7 +3,7 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 
 Cara Node.js bekerja :
 Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blocking, Node.js bersifat non-blocking, sebagaimana halnya JavaScript bekerja. Node.js berjalan dengan basis event (event-driven). Maksud dari Blocking secara sederhana adalah, bahwa suatu kode program akan dijalankan hingga selesai, baru kemudian beralih ke kode program selanjutnya.
-
+![nodejs](https://user-images.githubusercontent.com/62325265/76934751-4e332280-6922-11ea-91f1-c9b43a399235.png)
 Misalkan kita memiliki program dengan algoritma berikut:
 
 Terima rekues untuk halaman blog
