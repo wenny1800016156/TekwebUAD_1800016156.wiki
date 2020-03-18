@@ -16,6 +16,7 @@ Node.js, alih-alih mengalokasikan thread untuk setiap poin, dia hanya akan membu
 Langkah - langkah menginstal Node.js:
 Langkah 1 : Download NodeJS
 Bagi pengguna Windows, NodeJS Installer tersedia pada situs resmi NodeJS, yakni dialamat https://nodejs.org/download/. Pilih Windows Installer dan jangan lupa untuk menyesuaikan kondisi versi Windows pembaca, apakah sistem dengan 32 bit atau 64 bit
+![nodejs](https://user-images.githubusercontent.com/62325265/76935011-e29d8500-6922-11ea-88ab-7fc3947cfccb.png)
 Langkah 2 : Memasang NodeJS
 Cukup mudah memasang NodeJS pada komputer dengan spesifikasi Windows begitu juga Linux. Pada praktik ini Penulis menggunakan OS Windows 7. Berikut adalah detail langkah-langkah yang perlu pembaca ketahui
 Lakukan instalasi step by step seperti biasa.
