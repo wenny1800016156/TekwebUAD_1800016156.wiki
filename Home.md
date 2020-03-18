@@ -26,7 +26,7 @@ Untuk melakukan verifikasi apakah NodeJS / NPM telah terpasang dengan sempurna d
 Langkah 4 : Mengetes Servis NodeJS
 ![satu](https://user-images.githubusercontent.com/62325265/76935022-e7facf80-6922-11ea-8e9a-41f655f23005.png)
 Perlu pembaca ketahui bahwa selain berupa Framework, NodeJS juga memiliki web server sendiri yang terpasang otomatis setelah instalasi NodeJS berhasil. Pembaca tidak perlu melakukan instalasi web server semacam XAMPP ataupun AppServ untuk melakukan uji coba ini.
-
+![dua](https://user-images.githubusercontent.com/62325265/76935033-ec26ed00-6922-11ea-854b-8b0dff0315c8.png)
 Buat folder baru di dalam folder Documents user dengan nama NodeTest atau apapun
 Buka editor kesukaan pembaca dan tulis kode berikut :
 var http = require('http');
