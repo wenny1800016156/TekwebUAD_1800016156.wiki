@@ -3,7 +3,6 @@ Node.js adalah perangkat lunak yang didesain untuk mengembangkan aplikasi berbas
 
 Cara Node.js bekerja :
 Berbeda dengan bahasa pemrograman sisi server pada umumnya yang bersifat blocking, Node.js bersifat non-blocking, sebagaimana halnya JavaScript bekerja. Node.js berjalan dengan basis event (event-driven). Maksud dari Blocking secara sederhana adalah, bahwa suatu kode program akan dijalankan hingga selesai, baru kemudian beralih ke kode program selanjutnya.
-![nodejs](https://user-images.githubusercontent.com/62325265/76934751-4e332280-6922-11ea-91f1-c9b43a399235.png)
 Misalkan kita memiliki program dengan algoritma berikut:
 
 Terima rekues untuk halaman blog
@@ -24,6 +23,7 @@ Sesampai pada bagian Custom Setup, pembaca perlu berhenti sejenak dan memahami b
 Langkah 3 : Cek Instalasi NodeJS
 Untuk melakukan verifikasi apakah NodeJS / NPM telah terpasang dengan sempurna di Windows, pembaca hanya cukup membuka CMD (Command Line) Windows dan mengetikkan perintah npm  kemudian Enter.
 Langkah 4 : Mengetes Servis NodeJS
+![satu](https://user-images.githubusercontent.com/62325265/76935022-e7facf80-6922-11ea-8e9a-41f655f23005.png)
 Perlu pembaca ketahui bahwa selain berupa Framework, NodeJS juga memiliki web server sendiri yang terpasang otomatis setelah instalasi NodeJS berhasil. Pembaca tidak perlu melakukan instalasi web server semacam XAMPP ataupun AppServ untuk melakukan uji coba ini.
 
 Buat folder baru di dalam folder Documents user dengan nama NodeTest atau apapun
